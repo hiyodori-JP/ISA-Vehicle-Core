@@ -1,0 +1,16 @@
+GameProject {
+ ID "ISA_VehicleCore"
+ GUID "6D7A1B4D9EC018E2"
+ TITLE "ISA Vehicle Core"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+ Configurations {
+  GameProjectConfig PC {
+   PlatformHardware PC
+  }
+  GameProjectConfig HEADLESS {
+   PlatformHardware PC
+  }
+ }
+}
